@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Meow Meow Topup Diamond Top Up</title>
+<meta name="claude:search" content="Demo game diamond store in English and Khmer. Browse an event bundle and diamond packs, enter a player ID, choose USD or riel and a payment method, and get a sample receipt. No real payment is taken. Green style with a soft glow.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="img/logo.png">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#top"><img class="logo" src="img/logo.gif" alt="">Meow Meow Topup</a>
+  <nav>
+    <a href="#shop" data-t="navTop"></a><a href="#bundles" data-t="navBundles"></a><a href="#how" data-t="navHow"></a><a href="#help" data-t="navHelp"></a>
+  </nav>
+  <div class="switch" id="cur"><button type="button" data-v="USD">USD</button><button type="button" data-v="KHR">KHR</button></div>
+  <div class="switch" id="lang"><button type="button" data-v="km">ខ្មែរ</button><button type="button" data-v="en">EN</button></div>
+</header>
+<main id="top">
+  <div class="hero">
+    <div>
+      <span class="pill" data-t="event"></span>
+      <h1>Jade Festival</h1>
+      <p data-t="heroText"></p>
+      <div class="timer" aria-label="Time left"><div><b id="d">00</b><small data-t="days"></small></div><div><b id="h">00</b><small data-t="hours"></small></div><div><b id="m">00</b><small data-t="mins"></small></div><div><b id="s">00</b><small data-t="secs"></small></div></div>
+      <button type="button" class="btn gold" id="getEvent"></button>
+    </div>
+    <img src="img/hero.svg" alt="">
+  </div>
+  <section id="bundles"><div class="head"><h2>🎁 <span data-t="bundles"></span></h2><small data-t="delivery"></small></div><div class="bundles" id="bundleList"></div></section>
+  <form id="form" novalidate>
+    <div class="shop" id="shop">
+      <aside class="card account">
+        <div class="cover"><img src="img/hero.svg" alt=""><strong data-t="center"></strong></div>
+        <div class="body">
+          <h2><b>01</b><span data-t="account"></span></h2>
+          <p class="safe">🔒 <span data-t="nopass"></span></p>
+          <label><span data-t="pid"></span><input id="pid" inputmode="numeric" autocomplete="off" placeholder="123456789"></label>
+          <button type="button" class="btn wide" id="check" data-t="checkId"></button>
+          <p id="status" role="status"></p>
+          <a href="#help" id="where" data-t="q2"></a>
+        </div>
+      </aside>
+      <div class="steps-col">
+        <section class="card"><h2><b>02</b><span data-t="packs"></span></h2><p class="offer" id="offer" data-t="offer"></p><div class="grid" id="packs"></div></section>
+        <section class="card"><h2><b>03</b><span data-t="payment"></span></h2><div class="list" id="pays"></div></section>
+      </div>
+    </div>
+    <div class="checkout">
+      <div><small id="sum"></small><strong id="price"></strong></div>
+      <p id="err" role="alert"></p>
+      <button class="btn" data-t="buy"></button>
+    </div>
+  </form>
+  <section id="how"><h2 data-t="navHow"></h2><ol class="steps"><li data-t="how1"></li><li data-t="how2"></li><li data-t="how3"></li></ol></section>
+  <section id="help" class="card"><h2 data-t="navHelp"></h2>
+    <details><summary data-t="q1"></summary><p data-t="a1"></p></details>
+    <details id="findId"><summary data-t="q2"></summary><p data-t="a2"></p></details>
+  </section>
+  <footer data-t="demo"></footer>
+</main>
+<a class="up" href="#top" aria-label="Back to top">↑</a>
+<dialog id="zoom"><img id="zoomImg" alt=""><form method="dialog"><button class="btn" data-t="close"></button></form></dialog>
+<dialog id="dialog">
+  <h2 id="dtitle"></h2><dl id="details"></dl><p class="note" id="dnote"></p>
+  <div class="actions"><button type="button" class="btn ghost" id="back"></button><button type="button" class="btn" id="ok"></button></div>
+</dialog>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
